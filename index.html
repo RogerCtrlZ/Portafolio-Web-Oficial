@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rowl | Portafolio Web </title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <body>
+
+    <canvas id="bg-canvas"></canvas>
+
+    
+
+    
+   <div class="container-fluid">
+        <div class="row">
+            <div class="col-lg-12 col-md-12 col-sm-6 col-xs-4">
+    <div class="custom-cursor" id="cursor">
+        <img src="logo-cursor.png.png" alt="Logo Cursor" id="cursor-img">
+    </div>
+    <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12"></div>
+    <header class="navbar">
+        <div class="logo">
+            <a href="#home"><span>R</span>OWL</a>
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#home">Inicio</a></li>
+                <li><a href="#about">Nosotros</a></li>
+                <li><a href="#services">Servicios</a></li>
+                <li><a href="#portfolio">Portafolio</a></li>
+                <li><a href="#contact">Contacto</a></li>
+            </ul>
+        </nav>
+        <div class="menu-toggle" id="mobile-menu">
+            <i class="fas fa-bars"></i>
+        </div>
+    </header>
+
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-lg-12 col-md-12 col-sm-6 col-xs-4">
+    <section id="home" class="hero-section">
+        <div class="hero-content">
+            <h1>Marketing Digital <span>Pro</span></h1>
+            <p>Impulsamos el crecimiento de tu marca con estrategias de pauta, posicionamiento SEO y diseño de alto impacto.</p>
+            <div class="hero-buttons">
+                <a href="#portfolio" class="btn btn-primary">Ver Proyectos</a>
+                <a href="#contact" class="btn btn-secondary">Contáctanos</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title">Quiénes <span>Somos</span></h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <h3>Conectamos tu marca con los clientes ideales a través de estrategias basadas en datos.</h3>
+                    <p>Somos un equipo especializado en potenciar la presencia digital de negocios y empresas mediante campañas efectivas y diseño enfocado en conversión.</p>
+                    <div class="tech-stack">
+                        <span><i class="fab fa-react"></i> Google Ads</span>
+                        <span><i class="fab fa-react"></i> Meta Ads</span>
+                        <span><i class="fab fa-react"></i> SEO & SEM</span>
+                        <span><i class="fab fa-react"></i> Google Analytics</span>
+                        <span><i class="fab fa-react"></i> Copywriting</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services-section">
+        <div class="container">
+            <h2 class="section-title">Nuestros <span>Servicios</span></h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-external-link-alt service-icon"></i>
+                    <h3>Estrategia & Pauta Digital (SEM/Ads)</h3>
+                    <p>Creación y gestión de campañas optimizadas en Meta Ads (Facebook/Instagram) y Google Ads para maximizar tu retorno de inversión.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-mobile-alt service-icon"></i>
+                    <h3>Gestión de Redes Sociales & Branding</h3>
+                    <p>Diseño de identidad visual, creación de contenido estratégico y dinamización de comunidades para tu marca.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-rocket service-icon"></i>
+                    <h3>Posicionamiento Web & SEO</h3>
+                    <p>Optimización orgánica para ubicar tu sitio web en los primeros resultados de búsqueda y atraer tráfico cualificado.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="portfolio-section">
+        <div class="container">
+            <h2 class="section-title">Portafolio de <span>Proyectos</span></h2>
+            <div class="portfolio-grid">
+                <div class="portfolio-card">
+                    <div class="portfolio-img">
+                        <img src="image1.jpg" alt="Proyecto 1">
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>E-Commerce interactivo</h3>
+                        <p>Plataforma de comercio electrónico con pasarela de pagos integradas.</p>
+                        <a href="#" class="portfolio-link"><i class="fas fa-external-link-alt"></i> Ver Demo</a>
+                    </div>
+                </div>
+                <div class="portfolio-card">
+                    <div class="portfolio-img">
+                        <img src="image2.jpg" alt="Proyecto 2">
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Web App Dashboard</h3>
+                        <p>Panel de administración de datos en tiempo real con analíticas dinámicas.</p>
+                        <a href="#" class="portfolio-link"><i class="fas fa-external-link-alt"></i> Ver Demo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Has crecer tu<span>Proyecto</span></h2>
+            <div class="contact-wrapper">
+                <form id="contact-form" class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" required placeholder="Tu Nombre">
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" required placeholder="Tu Correo Electrónico">
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="5" required placeholder="Cuéntanos sobre tu empresa y qué objetivos quieres alcanzar..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Enviar Mensaje</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 Rowl. Todos los derechos reservados.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-tiktok"></i></a>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
